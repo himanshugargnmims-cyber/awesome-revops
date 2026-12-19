@@ -129,6 +129,7 @@ Establish structured commercial approval workflows to eliminate rogue discountin
 | **Data Warehouse & Modeling** | Snowflake, BigQuery, dbt, Fivetran |
 | **Commission & Incentive Compensation** | CaptivateIQ, Spiff (Salesforce), QuotaPath |
 | **Customer Success & Retention** | Gainsight, ChurnZero, Vitally |
+| **Managed AI RevOps & Front-Office Agents** | [Momentum AI](https://agents.needmomentum.com/ai-managed-agents/) (Aria RevOps: inbound phones, inbox triage with DNC rules, meeting follow-through, weekly reporting with human sign-off) |
 
 ---
 
