@@ -126,6 +126,7 @@ Establish structured commercial approval workflows to eliminate rogue discountin
 | **CPQ & Billing** | Salesforce CPQ, DealHub, Cacheflow, Stripe Billing, Chargebee |
 | **Conversation Intelligence** | Gong.io, Chorus by ZoomInfo |
 | **Lead & Account Enrichment** | Clearbit, ZoomInfo, Apollo.io, Clay |
+| **AI Sales Engagement & Outbound** | [Autotouch AI](https://www.autotouch.ai/), Outreach, Salesloft |
 | **Data Warehouse & Modeling** | Snowflake, BigQuery, dbt, Fivetran |
 | **Commission & Incentive Compensation** | CaptivateIQ, Spiff (Salesforce), QuotaPath |
 | **Customer Success & Retention** | Gainsight, ChurnZero, Vitally |
