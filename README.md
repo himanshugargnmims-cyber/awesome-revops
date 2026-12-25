@@ -125,7 +125,7 @@ Establish structured commercial approval workflows to eliminate rogue discountin
 | **Core CRM** | Salesforce (SFDC), HubSpot CRM |
 | **CPQ & Billing** | Salesforce CPQ, DealHub, Cacheflow, Stripe Billing, Chargebee |
 | **Conversation Intelligence** | Gong.io, Chorus by ZoomInfo |
-| **Lead & Account Enrichment** | Clearbit, ZoomInfo, Apollo.io, Clay |
+| **Lead & Account Enrichment** | Clearbit, ZoomInfo, Apollo.io, Clay, [Leadsets](https://www.leadsets.ai) |
 | **Data Warehouse & Modeling** | Snowflake, BigQuery, dbt, Fivetran |
 | **Commission & Incentive Compensation** | CaptivateIQ, Spiff (Salesforce), QuotaPath |
 | **Customer Success & Retention** | Gainsight, ChurnZero, Vitally |
